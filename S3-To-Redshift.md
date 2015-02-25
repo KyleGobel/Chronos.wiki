@@ -54,3 +54,6 @@ myproduct-bucket\logs\impressions\logdrop\2015-02-25\machine_name\impression_dat
 
 Everything after ``logdrop\`` will stay the same regardless of what directory we move it to
 
+Here's a link to the method that does this madness
+https://github.com/KyleGobel/Chronos/blob/master/src/Chronos.AWS/S3.cs#L144
+
